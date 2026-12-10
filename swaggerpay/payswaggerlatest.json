@@ -734,7 +734,7 @@
           "ExternalTransaction"
         ],
         "summary": "Get Updated Payment Response Details",
-        "description": "This endpoint retrieves payment transactions whose payment response was last modified between `DateFrom` and the optional `DateTo` values (both inclusive). If `DateTo` is not provided, it defaults to the current time.<br/>The period between `DateFrom` and `DateTo` (or the current time when `DateTo` is omitted) must not exceed `48 hours`. Requests exceeding this limit will return a `400 Bad Request` response.<br/>Transactions that have never been modified are not returned, except for transactions with a failed payment status.<br/>Results include transactions from all payment channels, are ordered by `ModifiedTimestamp` then `TransactionId` in ascending order, and contain a single record per transaction.",
+        "description": "This endpoint retrieves payment transactions whose payment response was last modified between `DateFrom` and the optional `DateTo` values (both inclusive). If `DateTo` is not provided, it defaults to the current time.<br/>The period between `DateFrom` and `DateTo` (or the current time when `DateTo` is omitted) must not exceed `30 days`. Requests exceeding this limit will return a `400 Bad Request` response.<br/>Transactions that have never been modified are not returned, except for transactions with a failed payment status.<br/>Results include transactions from all payment channels, are ordered by `ModifiedTimestamp` then `TransactionId` in ascending order, and contain a single record per transaction.",
         "parameters": [
           {
             "name": "DateFrom",
@@ -754,7 +754,7 @@
               "type": "string",
               "format": "dateTimeOffset",
               "example": "2023-06-28T07:00:00.000Z",
-              "description": "Date To is the user input in W3C-DTF Date format [YYYY-MM-DDThh:mm:ss.sTZD]. It is the inclusive upper bound of the last modified time of the payment response and defaults to the current time. It cannot be earlier than the date from value, and the window between Date From and Date To (or the current time when omitted) cannot exceed 48 hours."
+              "description": "Date To is the user input in W3C-DTF Date format [YYYY-MM-DDThh:mm:ss.sTZD]. It is the inclusive upper bound of the last modified time of the payment response and defaults to the current time. It cannot be earlier than the date from value, and the window between Date From and Date To (or the current time when omitted) cannot exceed 30 days."
             }
           },
           {
