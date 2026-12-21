@@ -1897,7 +1897,7 @@
           "terminalId": {
             "type": "string",
             "maxLength": 50,
-            "example": "Front Counter Terminal 1",
+            "example": "Device Name",
             "nullable": false,
             "description": "The paired device's Device Name in AMCS Pay Device Management."
           },
@@ -1980,7 +1980,7 @@
           "terminalId": {
             "type": "string",
             "maxLength": 50,
-            "example": "Front Counter Terminal 1",
+            "example": "Device Name",
             "nullable": false,
             "description": "The paired device's Device Name in AMCS Pay Device Management."
           },
