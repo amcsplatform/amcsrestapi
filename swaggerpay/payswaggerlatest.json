@@ -1896,9 +1896,10 @@
           },
           "terminalId": {
             "type": "string",
-            "example": "450-829-523",
+            "maxLength": 50,
+            "example": "Front Counter Terminal 1",
             "nullable": false,
-            "description": "The Terminal Id is the verifone terminal identity like a device serial number or a friendly name."
+            "description": "The paired device's Device Name in AMCS Pay Device Management."
           },
           "transactionAmount": {
             "type": "object",
@@ -1978,9 +1979,10 @@
           },
           "terminalId": {
             "type": "string",
-            "example": "450-829-523",
+            "maxLength": 50,
+            "example": "Front Counter Terminal 1",
             "nullable": false,
-            "description": "The Terminal Id is the verifone terminal device serial number."
+            "description": "The paired device's Device Name in AMCS Pay Device Management."
           },
           "emailAddress": {
             "type": "string",
